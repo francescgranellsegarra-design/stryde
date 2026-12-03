@@ -586,7 +586,32 @@ section.view{scroll-margin-top:calc(var(--fixed-header-height) + 14px)}
 #view-home #homeJeanCard .stryde-jean-photo{display:block!important;position:absolute!important;left:0!important;top:0!important;width:44%!important;height:100%!important;max-width:none!important;object-fit:cover!important;object-position:50% 49%!important;z-index:0!important;opacity:1!important;filter:none!important;pointer-events:none!important}
 #view-home #homeJeanCard .stryde-jean-shade{display:block!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(90deg,rgba(8,16,30,.02) 0%,rgba(8,16,30,.07) 16%,rgba(16,27,46,.93) 46%,#101b2e 80%)!important}
 #view-home #homeJeanCard .race-main,#view-home #homeJeanCard .countdown{position:relative!important;z-index:2!important}
-</style></head>
+</style>
+<style id="stryde-v96-photo-visibility">
+/* V9.6: Barcelona unmistakably visible on home Jean Bouin race card */
+#view-home #homeJeanCard {position:relative!important;isolation:isolate!important;overflow:hidden!important;background:#101b2e!important;}
+#view-home #homeJeanCard::before,#view-home #homeJeanCard::after {display:none!important;content:none!important;}
+#view-home #homeJeanCard > img.stryde-jean-photo {
+  display:block!important;visibility:visible!important;
+  position:absolute!important;inset:0 auto 0 0!important;
+  width:47%!important;height:100%!important;
+  object-fit:cover!important;object-position:50% 43%!important;
+  z-index:4!important;opacity:1!important;filter:brightness(1.30) saturate(1.25)!important;
+  transform:none!important;mix-blend-mode:normal!important;
+}
+#view-home #homeJeanCard > .stryde-jean-shade {
+  display:block!important;position:absolute!important;inset:0!important;
+  z-index:5!important;pointer-events:none!important;
+  background:linear-gradient(90deg,transparent 0%, transparent 25%,rgba(16,27,46,.30) 38%,#101b2e 49%,#101b2e 100%)!important;
+}
+#view-home #homeJeanCard > .race-main,
+#view-home #homeJeanCard > .countdown {position:relative!important;z-index:6!important;}
+@media (max-width:560px){
+ #view-home #homeJeanCard > img.stryde-jean-photo {width:48%!important;}
+ #view-home #homeJeanCard > .stryde-jean-shade {background:linear-gradient(90deg,transparent 0%,transparent 23%,rgba(16,27,46,.26) 33%,#101b2e 47%,#101b2e 100%)!important;}
+}
+</style>
+</head>
 <body>
   <div id="introSplash" role="status" aria-label="Abriendo STRYDE">
     <div class="intro-center">
@@ -632,7 +657,7 @@ section.view{scroll-margin-top:calc(var(--fixed-header-height) + 14px)}
             <div class="countdown"><strong id="madridHomeDays">—</strong><span id="madridHomeCaption">Días restantes</span></div>
           </section>
         </div>
-        <p class="race-note" style="color:#94a99a;font-size:10px;line-height:1.5;margin:-7px 0 14px">Jean Bouin: objetivo cumplido y 49:55 registrado en Strava. Vilanova, Granollers y Madrid: cuenta atrás según fecha; los resultados futuros se registran después.</p>
+        <p class="race-note" style="color:#94a99a;font-size:10px;line-height:1.5;margin:-7px 0 14px">STRYDE V9.6 · Jean Bouin: objetivo cumplido y 49:55 registrado en Strava. Vilanova, Granollers y Madrid: cuenta atrás según fecha; los resultados futuros se registran después.</p>
         <button type="button" class="hybrid-promo" data-go="plan"><span class="hybrid-promo-icon">21K</span><span><strong>PRÓXIMO RETO · VILANOVA 13 DIC</strong><small>Semana previa sin sobrecarga · gym de tren superior + running muy suave</small></span><span class="hybrid-arrow">↗</span></button>
         <section class="nextline" aria-label="Próximo entrenamiento">
           <div class="nexticon" aria-hidden="true">↗</div>
